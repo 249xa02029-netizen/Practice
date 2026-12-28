@@ -1,0 +1,13 @@
+#main-id{
+    text-decoration : underline;
+    text-align : center;
+    font-size : 50px;
+    color : olivedrab; 
+}
+.highlight { 
+    color : black;
+    font-size: 25px; 
+}
+body { 
+    background-color : bisque;
+}
